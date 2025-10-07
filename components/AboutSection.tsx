@@ -54,11 +54,11 @@ export default function AboutSection() {
           {/* Section Header */}
           <div className="text-center mb-16">
             <h2
-              className={`text-3xl sm:text-4xl lg:text-5xl font-bold text-balance mb-6 transition-all duration-700 ${
+              className={`text-3xl sm:text-4xl lg:text-5xl font-bold text-balance text-[#323232] mb-6 transition-all duration-700 ${
                 isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
               }`}
             >
-              چرا <span className="text-primary">هوش‌آنالیز</span>؟
+              چرا <span className="text-[#323232]">هوش‌آنالیز</span>؟
             </h2>
             <p
               className={`text-lg text-muted-foreground text-balance max-w-2xl mx-auto leading-relaxed transition-all duration-700 delay-100 ${
@@ -97,7 +97,7 @@ export default function AboutSection() {
 
           {/* Mission Statement */}
           <div
-            className={`mt-16 p-8 lg:p-12 rounded-2xl bg-gradient-to-br from-primary/10 via-accent/5 to-transparent border border-primary/20 transition-all duration-700 delay-500 ${
+            className={`mt-16 p-8 lg:p-12 rounded-2xl bg-gradient-to-br from-primary/10 via-accent/5 to-transparent border border-black/80 transition-all duration-700 delay-500 ${
               isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
             }`}
           >

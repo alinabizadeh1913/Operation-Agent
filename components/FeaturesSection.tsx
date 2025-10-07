@@ -73,11 +73,11 @@ export default function FeaturesSection() {
           {/* Section Header */}
           <div className="text-center mb-16">
             <h2
-              className={`text-3xl sm:text-4xl lg:text-5xl font-bold text-balance mb-6 transition-all duration-700 ${
+              className={`text-3xl sm:text-4xl lg:text-5xl font-bold text-[#323232] text-balance mb-6 transition-all duration-700 ${
                 isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
               }`}
             >
-              قابلیت‌های <span className="text-primary">پیشرفته</span>
+              قابلیت‌های <span className="text-[#323232]">پیشرفته</span>
             </h2>
             <p
               className={`text-lg text-muted-foreground text-balance max-w-2xl mx-auto leading-relaxed transition-all duration-700 delay-100 ${
@@ -93,7 +93,7 @@ export default function FeaturesSection() {
             {features.map((feature, index) => (
               <div
                 key={index}
-                className={`group p-6 rounded-2xl bg-card border border-border hover:border-primary/50 transition-all duration-500 hover:shadow-lg hover:shadow-primary/10 ${
+                className={`group p-6 rounded-2xl bg-card border border-black/80 hover:border-primary/50 transition-all duration-500 hover:shadow-lg hover:shadow-primary/10 ${
                   isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
                 }`}
                 style={{ transitionDelay: `${(index + 2) * 100}ms` }}

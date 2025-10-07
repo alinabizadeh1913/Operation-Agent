@@ -56,11 +56,11 @@ export default function UseCasesSection() {
           {/* Section Header */}
           <div className="text-center mb-16">
             <h2
-              className={`text-3xl sm:text-4xl lg:text-5xl font-bold text-balance mb-6 transition-all duration-700 ${
+              className={`text-3xl sm:text-4xl lg:text-5xl font-bold text-balance text-[#323232] mb-6 transition-all duration-700 ${
                 isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
               }`}
             >
-              کاربردهای <span className="text-primary">واقعی</span>
+              کاربردهای <span className="text-[#323232]">واقعی</span>
             </h2>
             <p
               className={`text-lg text-muted-foreground text-balance max-w-2xl mx-auto leading-relaxed transition-all duration-700 delay-100 ${
@@ -76,7 +76,7 @@ export default function UseCasesSection() {
             {useCases.map((useCase, index) => (
               <Card
                 key={index}
-                className={`group border-border hover:border-primary/50 transition-all duration-500 overflow-hidden ${
+                className={`group border-black/80 hover:border-primary/50 transition-all duration-500 overflow-hidden ${
                   isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
                 }`}
                 style={{ transitionDelay: `${(index + 2) * 150}ms` }}

@@ -16,7 +16,7 @@ export default function Home() {
       <FeaturesSection />
       <UseCasesSection />
       {/* <Testimonials /> */}
-      <CTASection />
+      {/* <CTASection /> */}
       <Footer />
     </main>
   )
